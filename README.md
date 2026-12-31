@@ -3,11 +3,11 @@
 # <div align="center"> <👋Ciao, World!>  </div>
 
 ### <div align="center">I'm Doruk from Switzerland :)</div>
-#### <div align="center">Co-founder of <a href="https://0sec.ai" target="_blank">0sec Labs</a>, researching cybersecurity for the agentic future.</div>
+#### <div align="center">Co-founder of <a href="https://0.security/" target="_blank">0security</a>, researching cybersecurity for the agentic future.</div>
 
 <div align="center">Building reproducible exploit evidence for software, AI systems, and security teams.</div>
 <div align="center">
-  <a href="https://0sec.ai/pwnkit" target="_blank">pwnkit</a> ·
+  <a href="https://0.security/" target="_blank">pwnkit</a> ·
   <a href="https://github.com/0sec-labs/foxguard" target="_blank">foxguard</a> ·
   <a href="https://github.com/opensoar-hq/opensoar-core" target="_blank">opensoar</a>
 </div>
@@ -26,8 +26,8 @@
 
 ## What I'm building
 
-- **[0sec](https://0sec.ai)**: cybersecurity research lab building an autonomous hacking engine that breaks software to secure it
-- **[pwnkit](https://0sec.ai/pwnkit)**: the closed-source autonomous hacking engine — finds and verifies real vulnerabilities across AI systems, web apps, code, and packages
+- **[0security](https://0.security/)**: cybersecurity research lab building an autonomous hacking engine that breaks software to secure it
+- **[pwnkit](https://0.security/)**: the closed-source autonomous hacking engine — finds and verifies real vulnerabilities across AI systems, web apps, code, and packages
 - **[foxguard](https://github.com/0sec-labs/foxguard)**: linter-fast security scanning and policy checks for catching regressions before deploy
 - **[opensoar](https://github.com/opensoar-hq/opensoar-core)**: response and orchestration for validated failures and incidents
 - **[Noeris](https://github.com/0sec-labs/noeris)**: 0sec research system for autonomous empirical discovery, currently led by a flagship GPU kernel optimization track
